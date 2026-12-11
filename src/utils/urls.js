@@ -1,4 +1,4 @@
-const BASE_URL = 'https://api.cryptoprices.tech';
+const BASE_URL = 'https://api.cryptoprices.pro';
 
 export const priceDataUrl = `${BASE_URL}/price`;
 export const marketActivityUrl = `${BASE_URL}/activity`;
